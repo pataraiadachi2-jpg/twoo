@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f6f8;
+  color: #333;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero img {
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.buttons button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.ios {
+  background: #26c6da;
+  color: white;
+}
+
+.mac {
+  background: #7e57c2;
+  color: white;
+}
+
+.track {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.content img {
+  width: 400px;
+}
+
+.text {
+  max-width: 300px;
+  text-align: left;
+}
+
+.access {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.access img {
+  margin-top: 30px;
+  width: 500px;
+}
+
+.workflow {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.card {
+  max-width: 250px;
+}
+
+.logos {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 50px;
+}
+
+.cta {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  background: #eee;
+}
+
+.links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.socials img {
+  margin-left: 10px;
+}
